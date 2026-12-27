@@ -1,0 +1,5 @@
+Package {
+    name: "browser_use_blood"
+    version: "0.1.0"
+    entry: "browser_use_blood.main"
+}
